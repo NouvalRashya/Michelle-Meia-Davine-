@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Thinking of You</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="sidebar">
+        <div class="s-icon"><img src="assets/folder-icon.png"></div>
+        <div class="s-icon"><img src="assets/scroll-icon.png"></div>
+        <div class="s-icon"><img src="assets/music.png"></div> 
+        <div class="s-icon"><img src="assets/camera-icon.png"></div>
+    </div>
+
+    <section id="page1" class="active">
+        <div class="window">
+            <div class="window-header">
+                <span>Message</span>
+                <div class="header-tools"><span>_</span><span>□</span><span>x</span></div>
+            </div>
+            <div class="window-body">
+                <div class="profile-area">
+                    <div class="img-frame"><img src="assets/profile.jpg"></div>
+                    <div class="text-info">
+                        <p class="txt-main">THINKING OF YOU...</p>
+                        <p class="txt-sub">CLICK TO SEE WHY</p>
+                         <p class="txt-sub">Michelle ❤️ Nouval</p>
+                    </div>
+                </div>
+                <div class="btn-row">
+                    <button class="win-btn" onclick="showPage('page2')">Yes</button>
+                    <button class="win-btn" id="btn-ignore">Ignore</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="page2">
+        <div class="folder-screen-wrapper" onclick="showPage('page3')">
+            <div class="folder-main-container">
+                <div class="speech-bubble">I ❤️ YOU</div>
+                <img src="assets/folder-icon.png" class="folder-pixel-img">
+            </div>
+            <button class="click-to-open-btn">CLICK TO OPEN</button>
+        </div>
+    </section>
+
+    <section id="page3">
+        <div class="window selection-window">
+            <div class="window-header">
+                <span>CHOOSE ONE :)</span>
+                <div class="header-tools"><span>-</span><span>□</span><span>x</span></div>
+            </div>
+            <div class="icon-grid">
+                <div class="grid-item" onclick="zoomAndGo(this, 'page-camera')">
+                    <img src="assets/camera-icon.png"><p>Camera</p>
+                </div>
+                <div class="grid-item" onclick="zoomAndGo(this, 'page-scroll')">
+                    <img src="assets/scroll-icon.png"><p>Message</p>
+                </div>
+                <div class="grid-item" onclick="zoomAndGo(this, 'page-gift')">
+                    <img src="assets/gift-icon.png"><p>Gift</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="page-camera">
+        <div class="window gallery-window">
+            <div class="window-header">
+                <span>Gallery.exe</span>
+                <button class="close-btn" onclick="showPage('page3')">x</button>
+            </div>
+            <div class="window-body scrollable no-padding">
+                <div class="video-container">
+                    <video controls autoplay muted loop>
+                        <source src="assets/video.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="photo-album">
+                    <img src="assets/1.jpg"><img src="assets/2.jpg">
+                    <img src="assets/3.jpg"><img src="assets/4.jpg">
+                    <img src="assets/5.jpg"><img src="assets/6.jpg">
+                    <img src="assets/7.jpg"><img src="assets/8.jpg">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="page-scroll">
+        <div class="full-screen-container">
+            <div class="message-scroll-box">
+                <img src="assets/pesan.png" class="full-img-msg">
+                <div class="back-footer">
+                    <button class="win-btn" onclick="showPage('page3')">Back to Menu</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="page-gift">
+        <div class="window mario-window">
+            <div class="window-header">
+                <span>Proposal.exe</span>
+                <button class="close-btn" onclick="showPage('page3')">x</button>
+            </div>
+            <div class="window-body mario-content">
+                <h2 class="mario-title">3726 MDPL</h2>
+                <img src="assets/mario.jpg" class="mario-img">
+                <p class="mario-ques" id="question-text">MOVIE DATE ON 5TH DECEMBER?</p>
+                <p class="mario-ques">3726 MDPl</p>
+                <div class="btn-row">
+                    <button class="win-btn" id="btn-yes" onclick="showPage('page-final')">Yes</button>
+                    <button class="win-btn" id="btn-no" onclick="growYes()">No</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="page-final">
+        <div class="final-box">
+                 <h1>YEAAAYY!! ❤️</h1>
+            <h1>THANK YOU FOR</h1>
+            <h1>SAYING YES, BABE.</h1>
+            <h1>I'M REALLY</h1>
+            <h1>LOOKING FORWARD</h1>
+            <h1>TO IT</h1>
+            <h1>I LOVE YOU</h1>
+            <h1>ALWAYS🫶</h1>
+            <button class="win-btn" onclick="showPage('page3')">Back</button>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
